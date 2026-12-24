@@ -8,7 +8,7 @@ A browser cannot use a key in the Windows certificate store for signing document
 receives digests, signs them with the user's key and sends the signature values back. It never receives the
 documents.
 
-The design of the whole system is in the [project write-up](https://github.com/boldizsar-labs/signing-case-study).
+The design of the whole system is in the [project write-up](https://github.com/boldizsar-labs/signing-platform).
 The signing service behind the web application is not public. This is a portfolio project, and it has only been
 used with test certificates.
 
