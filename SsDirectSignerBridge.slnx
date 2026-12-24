@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/SsDirectSignerBridge/SsDirectSignerBridge.csproj" />
+  <Project Path="tests/SsDirectSignerBridge.Tests/SsDirectSignerBridge.Tests.csproj" />
+</Solution>

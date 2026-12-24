@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="A szolgáltatás nem érhető el ({0}): {1}" xml:space="preserve">
+    <value>The service is not reachable ({0}): {1}</value>
+  </data>
+  <data name="Az aláírási munkamenet lezárult vagy lejárt. A részleteket a webes felület mutatja." xml:space="preserve">
+    <value>The signing session is closed or has expired. The web page shows the details.</value>
+  </data>
+  <data name="Túl sok sikertelen próbálkozás, várjon egy percet." xml:space="preserve">
+    <value>Too many failed attempts. Wait a minute.</value>
+  </data>
+  <data name="A szolgáltatás hibát adott ({0}): {1}" xml:space="preserve">
+    <value>The service returned an error ({0}): {1}</value>
+  </data>
+  <data name="A szolgáltatás üres választ adott." xml:space="preserve">
+    <value>The service returned an empty response.</value>
+  </data>
+  <data name="A hivatkozás nem aláírási link (sign-client://)." xml:space="preserve">
+    <value>This is not a signing link (sign-client://).</value>
+  </data>
+  <data name="Az aláírási linkből hiányzik a szolgáltatás címe vagy a token." xml:space="preserve">
+    <value>The signing link has no service address or token.</value>
+  </data>
+  <data name="Érvénytelen szolgáltatáscím az aláírási linkben: {0}" xml:space="preserve">
+    <value>Invalid service address in the signing link: {0}</value>
+  </data>
+  <data name="{0} ({1}, lejár: {2})" xml:space="preserve">
+    <value>{0} ({1}, expires {2})</value>
+  </data>
+  <data name="A helyi aláíró program ({0}) telepítve van. A webes felület aláírási gombja indítja el." xml:space="preserve">
+    <value>The local signing app ({0}) is installed. The signing button on the web page starts it.</value>
+  </data>
+  <data name="Engedélyezett aláíró oldalak:" xml:space="preserve">
+    <value>Allowed signing sites:</value>
+  </data>
+  <data name="Eltávolítja a programot?" xml:space="preserve">
+    <value>Uninstall the app?</value>
+  </data>
+  <data name="A helyi aláíró program eltávolítva." xml:space="preserve">
+    <value>The local signing app has been uninstalled.</value>
+  </data>
+  <data name="A program most frissíti magát az Ön felhasználójának (rendszergazdai jog nem kell)." xml:space="preserve">
+    <value>The app will now update itself for your user (no admin rights needed).</value>
+  </data>
+  <data name="A program most telepíti magát az Ön felhasználójának (rendszergazdai jog nem kell)." xml:space="preserve">
+    <value>The app will now install itself for your user (no admin rights needed).</value>
+  </data>
+  <data name="Ez a program a webes felületen indított személyes aláírásokat végzi a kártyával vagy az e-Szignó mobil aláírással (mTKSZ)." xml:space="preserve">
+    <value>This app creates the personal signatures started on the web page, with your smart card or e-Szignó mobile signing (mTKSZ).</value>
+  </data>
+  <data name="Folytatja?" xml:space="preserve">
+    <value>Continue?</value>
+  </data>
+  <data name="A telepítés kész. Az aláírást a webes felületen indíthatja; a böngésző az első alkalommal rákérdez, megnyithatja-e a helyi aláíró programot." xml:space="preserve">
+    <value>Installation complete. Start signing on the web page; the first time, the browser asks whether it may open the local signing app.</value>
+  </data>
+  <data name="A szolgáltatás {0} lenyomata hibás hosszúságú." xml:space="preserve">
+    <value>The service's {0} digest has the wrong length.</value>
+  </data>
+  <data name="A tanúsítvány kulcsa nem RSA vagy EC, ezzel nem lehet aláírni." xml:space="preserve">
+    <value>The certificate key is neither RSA nor EC, so it cannot sign.</value>
+  </data>
+  <data name="Nem támogatott lenyomat-algoritmus: {0}" xml:space="preserve">
+    <value>Unsupported digest algorithm: {0}</value>
+  </data>
+  <data name="A program helye nem állapítható meg." xml:space="preserve">
+    <value>Cannot determine where the app is located.</value>
+  </data>
+  <data name="ss-direct-signer-bridge (helyi aláíró)" xml:space="preserve">
+    <value>ss-direct-signer-bridge (local signer)</value>
+  </data>
+  <data name="Helyi aláíró" xml:space="preserve">
+    <value>Local signer</value>
+  </data>
+  <data name="Váratlan hiba: {0}" xml:space="preserve">
+    <value>Unexpected error: {0}</value>
+  </data>
+  <data name="Ez az aláírási kérés már lezárult." xml:space="preserve">
+    <value>This signing request is already closed.</value>
+  </data>
+  <data name="Aláírás előkészítése: {0}" xml:space="preserve">
+    <value>Preparing to sign: {0}</value>
+  </data>
+  <data name="A szolgáltatás nem fogadta el a tanúsítványt." xml:space="preserve">
+    <value>The service did not accept the certificate.</value>
+  </data>
+  <data name="Lejárt a határidő, mielőtt a szolgáltatás előkészítette a dokumentumokat." xml:space="preserve">
+    <value>The deadline passed before the service prepared the documents.</value>
+  </data>
+  <data name="Aláírás: {0}. Ha a kártya PIN-t kér, vagy a mobilon jóváhagyást, adja meg." xml:space="preserve">
+    <value>Signing: {0}. Enter your PIN if the card asks for it, or approve on your phone.</value>
+  </data>
+  <data name="{0} dokumentum aláírása. Ha a kártya PIN-t kér, vagy a mobilon jóváhagyást, adja meg." xml:space="preserve">
+    <value>Signing {0} documents. Enter your PIN if the card asks for it, or approve on your phone.</value>
+  </data>
+  <data name="Az aláírás nem sikerült a kulccsal: {0}" xml:space="preserve">
+    <value>Signing with the key failed: {0}</value>
+  </data>
+  <data name="Ezen a gépen nincs aláírásra alkalmas tanúsítvány. Csatlakoztassa a kártyát, vagy ellenőrizze a Cert Manager programot." xml:space="preserve">
+    <value>No certificate suitable for signing on this computer. Connect your card, or check Cert Manager.</value>
+  </data>
+  <data name="Ezen a gépen nincs meg a beállított tanúsítvány ({0}). Csatlakoztassa a kártyát, vagy ellenőrizze a Cert Manager programot, majd indítsa újra az aláírást a webes felületen." xml:space="preserve">
+    <value>The configured certificate ({0}) is not on this computer. Connect your card or check Cert Manager, then start signing again on the web page.</value>
+  </data>
+  <data name="{0} és még {1}" xml:space="preserve">
+    <value>{0} and {1} more</value>
+  </data>
+  <data name="Szolgáltatás: kapcsolódás..." xml:space="preserve">
+    <value>Service: connecting...</value>
+  </data>
+  <data name="Kapcsolódás a szolgáltatáshoz..." xml:space="preserve">
+    <value>Connecting to the service...</value>
+  </data>
+  <data name="Lejárat: —" xml:space="preserve">
+    <value>Time left: -</value>
+  </data>
+  <data name="Tanúsítvány: még nincs kiválasztva" xml:space="preserve">
+    <value>Certificate: not selected yet</value>
+  </data>
+  <data name="A szolgáltatás válaszára várunk..." xml:space="preserve">
+    <value>Waiting for the service...</value>
+  </data>
+  <data name="Művelet megszakítása" xml:space="preserve">
+    <value>Cancel signing</value>
+  </data>
+  <data name="Tálcára" xml:space="preserve">
+    <value>To tray</value>
+  </data>
+  <data name="Bezárás" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="Szolgáltatás: {0}" xml:space="preserve">
+    <value>Service: {0}</value>
+  </data>
+  <data name="Várt aláíró: {0}" xml:space="preserve">
+    <value>Expected signer: {0}</value>
+  </data>
+  <data name="Dokumentumok betöltve." xml:space="preserve">
+    <value>Documents loaded.</value>
+  </data>
+  <data name="A szolgáltatás előkészíti a dokumentumokat..." xml:space="preserve">
+    <value>The service is preparing the documents...</value>
+  </data>
+  <data name="Tanúsítvány: {0}" xml:space="preserve">
+    <value>Certificate: {0}</value>
+  </data>
+  <data name="Megszakítás..." xml:space="preserve">
+    <value>Cancelling...</value>
+  </data>
+  <data name="A művelet megszakítása folyamatban..." xml:space="preserve">
+    <value>Cancelling the operation...</value>
+  </data>
+  <data name="Sikeres aláírás." xml:space="preserve">
+    <value>Signed.</value>
+  </data>
+  <data name="Az aláírás elkészült. A böngészőben folytathatja." xml:space="preserve">
+    <value>Signing is complete. Continue in your browser.</value>
+  </data>
+  <data name="Az aláírás megszakítva." xml:space="preserve">
+    <value>Signing cancelled.</value>
+  </data>
+  <data name="A művelet megszakítva. A böngészőben újraindíthatja." xml:space="preserve">
+    <value>The operation was cancelled. You can restart it in your browser.</value>
+  </data>
+  <data name="Hiba történt." xml:space="preserve">
+    <value>An error occurred.</value>
+  </data>
+  <data name="Lejárat: lejárt" xml:space="preserve">
+    <value>Time left: expired</value>
+  </data>
+  <data name="Lejárat: {0}" xml:space="preserve">
+    <value>Time left: {0}</value>
+  </data>
+  <data name="Az aláírás folyamatban van. Megszakítja?" xml:space="preserve">
+    <value>Signing is in progress. Cancel it?</value>
+  </data>
+  <data name="A helyi aláíró a tálcán fut tovább." xml:space="preserve">
+    <value>The local signer keeps running in the tray.</value>
+  </data>
+  <data name="Megnyitás" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="Kilépés" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="Ez a program nem ír alá ennek a szolgáltatásnak: {0}." xml:space="preserve">
+    <value>This app does not sign for this service: {0}.</value>
+  </data>
+  <data name="Ha ez az Ön szervezetének aláíró oldala, kérje a rendszergazdát, hogy vegye fel az engedélyezett címek közé." xml:space="preserve">
+    <value>If this is your organization's signing site, ask your administrator to add it to the allowed addresses.</value>
+  </data>
+  <data name="Az aláírás elkészült. Az eredményt a webes felület mutatja." xml:space="preserve">
+    <value>Signing is complete. The web page shows the result.</value>
+  </data>
+  <data name="Több tanúsítvány is megfelel. Melyikkel írja alá? ({0})" xml:space="preserve">
+    <value>Several certificates match. Which one should sign? ({0})</value>
+  </data>
+  <data name="Dokumentum" xml:space="preserve">
+    <value>Document</value>
+  </data>
+  <data name="A szolgáltatás nem küldött aláírandó dokumentumot." xml:space="preserve">
+    <value>The service sent no document to sign.</value>
+  </data>
+  <data name="A szolgáltatás {0} eljárást kér, ez nem illik a tanúsítvány kulcsához." xml:space="preserve">
+    <value>The service asks for {0}, which does not fit the certificate's key.</value>
+  </data>
+</root>
