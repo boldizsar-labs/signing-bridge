@@ -1,7 +1,7 @@
 # Direct Signer Bridge
 
 A small Windows program that signs with the user's own key for the
-[Direct Signer](https://github.com/boldizsar-labs/signing-web) web application. .NET 9, Windows Forms, one
+[Direct Signer](https://github.com/boldizsar-labs/signing-web) web application. .NET 10, Windows Forms, one
 self-contained exe. The UI is in Hungarian and English.
 
 A browser cannot use a key in the Windows certificate store for signing documents. The Bridge fills this gap: it
